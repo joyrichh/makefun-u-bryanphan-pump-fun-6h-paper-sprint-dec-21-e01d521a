@@ -1,0 +1,11 @@
+Build a Make.Fun entry for the pump.fun 6H Paper Sprint (Dec 21) bounty
+(slug u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a): a fresh,
+deterministic, Python standard-library-only paper-trading bot for the
+pumpfun-replay/v2 harness, following the prepared spec's winning edge —
+two-speed broad-demand confirmation on mature curves, volatility-scaled
+probe-then-pyramid sizing inside the order cap, pre-committed exits,
+guardrail pacing probes, and a drawdown governor. Validate on the kit's
+dev dataset in consecutive and shifted 6-hour slices (net PnL > 0 on both,
+at least 25 distinct mints round-tripped per slice, max drawdown <= 10%),
+tuning only changes that improve both splits. No real funds, no fresh-launch
+sniping, one entry per mint.
